@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ambient Weather</string>
+    <string name="notification_listener_label">Ambient Weather Notification Panel</string>
+    <string name="live_wallpaper_label">Ambient Weather Scene</string>
+    <string name="live_wallpaper_description">AI city scenery and live weather atmosphere synced to your lock screen and home screen.</string>
+    <string name="accessibility_gesture_service_label">Ambient Weather Swipe Gestures</string>
+    <string name="accessibility_gesture_service_description">Allows swiping down on the home screen to pull down Android\'s system notification shade. Does not read screen content.</string>
+</resources>

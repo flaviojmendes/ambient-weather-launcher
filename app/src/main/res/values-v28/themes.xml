@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.AmbientWeatherLauncher" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ambient_night_bg</item>
+        <item name="android:colorBackground">@color/ambient_night_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
